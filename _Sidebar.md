@@ -5,7 +5,7 @@
     * [Cheat Sheet]()
 * [API Reference]()
 
-# Communication
+## Communication
 
 * [FAQ]()
 * [Ask a question]()
