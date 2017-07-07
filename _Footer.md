@@ -1,1 +1,1 @@
-[Baidu](www.baidu.com) - [Google](google.com)
+[Baidu](http://www.baidu.com) - [Google](http://www.google.com)
